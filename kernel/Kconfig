@@ -1,0 +1,5 @@
+config WANBAI_DRIVER
+    tristate "Wanbai Driver"
+    default y
+    help
+    This is the wanbai driver
